@@ -1,6 +1,6 @@
 # Multi-Cloud Security Governance Playbook
 
-**Independent fictional case study — proposed operational procedure. Not implemented or tested.**
+This playbook outlines proposed operational procedures for the fictional governance case study.
 
 ## Case 1: Review and introduce a new public-access guardrail
 

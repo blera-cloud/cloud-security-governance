@@ -1,7 +1,5 @@
 # Secure Multi-Cloud Governance | Architecture Case Study
 
-**Status:** Architecture design and proposed controls · Not deployed · Validation not executed
-
 ## Executive summary
 
 This independent portfolio case study designs a security baseline for a fictional organization, Northstar Services, that operates an internal records application across Microsoft Azure and AWS. The objective is to establish consistent security outcomes while preserving each platform's native authorization model. It does not assume that Azure Policy and AWS service control policies are interchangeable.
@@ -152,4 +150,3 @@ For an approved exercise, capture timestamps, principal role, non-sensitive reso
 - AWS: [IAM Identity Center permission sets](https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html), [Service control policies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html), [IAM permissions boundaries](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html).
 - AWS: [Secrets Manager VPC endpoints](https://docs.aws.amazon.com/secretsmanager/latest/userguide/vpc-endpoint-overview.html), [CloudTrail organization trails](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html), [Security Hub CSPM controls](https://docs.aws.amazon.com/securityhub/latest/userguide/controls-view-manage.html).
 
-**Validation status:** No live policy assignment, role activation, endpoint, network, log or cloud deployment was executed. All acceptance checks remain proposed.
